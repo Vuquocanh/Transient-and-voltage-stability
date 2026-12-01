@@ -25,11 +25,11 @@ pip install -r requirements.txt
 Run each script from the repository folder:
 
 ```bash
-python assignment 2_part 1.py
-python assignment 2_part 2.1.py
-python assignment 2_part 2.2.py
+python "assignment 2_part 1.py"
+python "assignment 2_part 2.1.py"
+python "assignment 2_part 2.2.py"
 ```
 
 Numerical results are printed to the console and the figures are saved as PNG files (300 dpi) in the
-current folder. `assignment2_part1.py` also opens the figures in a window at the end (`plt.show()`).
+current folder. `assignment 2_part 1.py` also opens the figures in a window at the end (`plt.show()`).
 Each script takes a few seconds at most.
